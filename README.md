@@ -6,6 +6,8 @@ It is intended for store operators who need to reindex without shell access and 
 
 Product page: [Magento 2 Indexer Manager](https://kishansavaliya.com/magento-2-indexer-manager.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Index Management grid with the Indexer Manager controls](docs/images/hero.png)
 
 ## Features
@@ -231,7 +233,7 @@ The `panth_indexer_manager_run_log` table is declared through declarative schema
 ## Support
 
 - Product page: [Magento 2 Indexer Manager](https://kishansavaliya.com/magento-2-indexer-manager.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-indexer-manager/issues)
 
