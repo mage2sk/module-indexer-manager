@@ -233,7 +233,7 @@ The `panth_indexer_manager_run_log` table is declared through declarative schema
 ## Support
 
 - Product page: [Magento 2 Indexer Manager](https://kishansavaliya.com/magento-2-indexer-manager.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-indexer-manager/issues)
 
